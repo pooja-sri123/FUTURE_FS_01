@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pooja Pisari — CS Engineer & AI Developer</title>
+  <meta name="description" content="B.Tech CS (AI&ML) student passionate about AI, software development, and building real-world solutions. Available for internships and full-time roles." />
+  <meta name="keywords" content="Full Stack Developer, React, Node.js, MongoDB, Portfolio, Web Developer India" />
+  <meta property="og:title" content="Pooja Pisari — CS Engineer & AI Developer" />
+  <meta property="og:description" content="Building intelligent solutions that matter." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Cabinet+Grotesk:wght@300;400;500;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">PP<span class="blink">_</span></div>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <div class="preloader-text">Loading portfolio...</div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <nav class="mobile-nav">
+      <a href="#about"      onclick="closeMobile()"><span>01</span>About</a>
+      <a href="#skills"     onclick="closeMobile()"><span>02</span>Skills</a>
+      <a href="#projects"   onclick="closeMobile()"><span>03</span>Projects</a>
+      <a href="#experience" onclick="closeMobile()"><span>04</span>Experience</a>
+      <a href="#contact"    onclick="closeMobile()"><span>05</span>Contact</a>
+    </nav>
+    <div class="mobile-socials">
+      <a href="https://github.com/pooja-sri123" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/pooja-pisari" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+
+  <!-- ── NAVBAR ── -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="nav-brand">
+      <div class="brand-mark">PP</div>
+      <span>Pooja Pisari</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <div class="nav-right">
+      <a href="#contact" class="btn-nav">Hire Me ↗</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+        <span class="badge-sep">·</span>
+        📍 Hyderabad, India
+      </div>
+
+      <h1 class="hero-heading">
+        <span class="h-row"><span class="h-word reveal-word">Full</span> <span class="h-word reveal-word">Stack</span></span>
+        <span class="h-row h-italic"><em class="reveal-word">Developer</em></span>
+        <span class="h-row"><span class="h-word reveal-word h-outline">&amp;</span> <span class="h-word reveal-word">Creator</span></span>
+      </h1>
+
+      <p class="hero-desc reveal-up">
+        I build <strong>AI-powered</strong>, <strong>scalable</strong>, and <strong>impactful</strong> solutions —
+        from intelligent learning platforms to compliance systems.
+        Turning ideas into production-ready digital products.
+      </p>
+
+      <div class="hero-btns reveal-up">
+        <a href="#projects" class="btn-primary">Explore My Work →</a>
+        <a href="assets/resume.pdf" class="btn-ghost" download>Download CV ↓</a>
+      </div>
+
+      <div class="hero-socials reveal-up">
+        <a href="https://github.com/pooja-sri123" target="_blank" class="hs-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+        <span class="hs-sep"></span>
+        <a href="https://www.linkedin.com/in/pooja-pisari" target="_blank" class="hs-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <span class="hs-sep"></span>
+        <a href="mailto:pisaripoojapooja@gmail.com" class="hs-link">✉ Email</a>
+      </div>
+    </div>
+
+    <!-- Stats card -->
+    <div class="hero-stats reveal-up">
+      <div class="hs-item">
+        <strong class="count" data-target="3">0</strong><sup>+</sup>
+        <span>Projects Built</span>
+      </div>
+      <div class="hs-div"></div>
+      <div class="hs-item">
+        <strong class="count" data-target="130">0</strong><sup>+</sup>
+        <span>CodeChef Problems</span>
+      </div>
+      <div class="hs-div"></div>
+      <div class="hs-item">
+        <strong class="count" data-target="100">0</strong><sup>%</sup>
+        <span>Dedication</span>
+      </div>
+    </div>
+
+    <div class="scroll-down">
+      <div class="sd-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-tag reveal">
+        <span class="tag-num">01</span><span>About Me</span>
+      </div>
+      <h2 class="section-heading reveal">The person <em>behind</em><br />the keyboard.</h2>
+
+      <div class="about-grid">
+        <div class="about-photo-col reveal">
+          <div class="photo-frame">
+            <!-- Replace div below with your actual photo:
+                 <img src="assets/images/photo.jpg" alt="Pooja Pisari" /> -->
+            <div class="photo-placeholder">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="22" r="14" fill="var(--gold)" opacity=".2"/>
+                <ellipse cx="32" cy="56" rx="22" ry="14" fill="var(--gold)" opacity=".1"/>
+              </svg>
+              <p>Pooja Pisari</p>
+              <small>Add photo.jpg to assets/images/</small>
+            </div>
+            <div class="photo-line"></div>
+          </div>
+
+          <div class="about-float-card">
+            <span class="fc-emoji">⚡</span>
+            <div>
+              <strong>Open to Internships</strong>
+              <small>AI &amp; Full Stack Roles</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <p class="about-lead reveal">
+            Hey! I'm <strong>Pooja Pisari</strong>, a passionate Computer Science student
+            specialising in Artificial Intelligence &amp; Machine Learning at IARE, Hyderabad.
+            I love building intelligent systems that make a real difference.
+          </p>
+          <p class="about-body reveal">
+            Currently in my 2nd year of B.Tech CSE (AI&amp;ML) and interning at <strong>Future Interns</strong>,
+            I've built AI-powered platforms for education and compliance — from multilingual
+            student dashboards to automated policy systems. Each project sharpens my skills
+            and my drive to build things that matter.
+          </p>
+          <p class="about-body reveal">
+            I am a passionate B.Tech Computer Science student with a strong interest in
+            Artificial Intelligence and Software Development. I continuously improve my
+            problem-solving skills — solving 130+ problems on CodeChef — and explore
+            AI-driven solutions that create real impact.
+          </p>
+
+          <div class="about-chips reveal">
+            <div class="chip">🎓 B.Tech CSE (AI&amp;ML) · 2028</div>
+            <div class="chip">📍 Hyderabad, India</div>
+            <div class="chip">🌐 English · Telugu · Hindi</div>
+            <div class="chip">🏆 SIH 2025 Participant</div>
+          </div>
+
+          <div class="about-actions reveal">
+            <a href="#contact" class="btn-primary">Let's Talk</a>
+            <a href="assets/resume.pdf" class="btn-ghost" download>View Resume ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-tag reveal">
+        <span class="tag-num">02</span><span>Skills &amp; Stack</span>
+      </div>
+      <h2 class="section-heading reveal">Tools I use to<br /><em>build the future.</em></h2>
+      <p class="section-sub reveal">A curated arsenal of technologies I use to craft end-to-end web applications — from idea to deployment.</p>
+
+      <!-- Scrolling tech ticker -->
+      <div class="ticker-wrap reveal">
+        <div class="ticker-track">
+          <span>Python</span><span class="dot">·</span>
+          <span>Java</span><span class="dot">·</span>
+          <span>C</span><span class="dot">·</span>
+          <span>C++</span><span class="dot">·</span>
+          <span>HTML5</span><span class="dot">·</span>
+          <span>CSS3</span><span class="dot">·</span>
+          <span>MySQL</span><span class="dot">·</span>
+          <span>VS Code</span><span class="dot">·</span>
+          <span>GitHub</span><span class="dot">·</span>
+          <span>Artificial Intelligence</span><span class="dot">·</span>
+          <span>Machine Learning</span><span class="dot">·</span>
+          <span>Problem Solving</span><span class="dot">·</span>
+          <span>Python</span><span class="dot">·</span>
+          <span>Java</span><span class="dot">·</span>
+          <span>C</span><span class="dot">·</span>
+          <span>C++</span><span class="dot">·</span>
+          <span>HTML5</span><span class="dot">·</span>
+          <span>CSS3</span><span class="dot">·</span>
+          <span>MySQL</span><span class="dot">·</span>
+          <span>VS Code</span><span class="dot">·</span>
+          <span>GitHub</span><span class="dot">·</span>
+          <span>Artificial Intelligence</span><span class="dot">·</span>
+          <span>Machine Learning</span><span class="dot">·</span>
+          <span>Problem Solving</span><span class="dot">·</span>
+        </div>
+      </div>
+
+      <!-- Bento cards -->
+      <div class="skills-bento">
+
+        <div class="sk-card sk-wide reveal">
+          <div class="sk-icon">🖥️</div>
+          <h3>Programming Languages</h3>
+          <p>Strong foundation in multiple programming languages, with a focus on problem-solving, algorithms, and building efficient solutions.</p>
+          <div class="sk-tags"><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>HTML5</span></div>
+          <div class="sk-bar-wrap">
+            <span class="sk-bar-label">Proficiency</span>
+            <div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div>
+            <span class="sk-pct">88%</span>
+          </div>
+        </div>
+
+        <div class="sk-card reveal">
+          <div class="sk-icon">🤖</div>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Building intelligent systems and AI-powered platforms — from multilingual learning tools to automated compliance engines.</p>
+          <div class="sk-tags"><span>Artificial Intelligence</span><span>ML Concepts</span><span>Python AI</span><span>Data Analysis</span></div>
+          <div class="sk-bar-wrap">
+            <span class="sk-bar-label">Proficiency</span>
+            <div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div>
+            <span class="sk-pct">80%</span>
+          </div>
+        </div>
+
+        <div class="sk-card reveal">
+          <div class="sk-icon">🗄️</div>
+          <h3>Database &amp; Backend</h3>
+          <p>Designing and managing relational databases, building backend logic with Python and Java for real-world applications.</p>
+          <div class="sk-tags"><span>MySQL</span><span>Python</span><span>Java</span><span>Backend Logic</span></div>
+          <div class="sk-bar-wrap">
+            <span class="sk-bar-label">Proficiency</span>
+            <div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div>
+            <span class="sk-pct">75%</span>
+          </div>
+        </div>
+
+        <div class="sk-card sk-tall reveal">
+          <div class="sk-icon">🚀</div>
+          <h3>Tools &amp; Platforms</h3>
+          <p>Using industry-standard tools and platforms to write, manage, and deploy code effectively and collaboratively.</p>
+          <div class="sk-tags"><span>VS Code</span><span>GitHub</span><span>Git</span><span>CodeChef</span><span>Open Source</span></div>
+          <div class="sk-bar-wrap">
+            <span class="sk-bar-label">Proficiency</span>
+            <div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div>
+            <span class="sk-pct">85%</span>
+          </div>
+          <ul class="sk-checklist">
+            <li>✓ Version Control (Git)</li>
+            <li>✓ Open Source Contribution</li>
+            <li>✓ Problem Solving (130+ CodeChef)</li>
+            <li>✓ Team Collaboration (SIH 2025)</li>
+          </ul>
+        </div>
+
+        <div class="sk-card sk-soft reveal">
+          <div class="soft-grid">
+            <div class="soft-item"><span>🎯</span><strong>Problem Solving</strong><small>130+ CodeChef</small></div>
+            <div class="soft-item"><span>🤝</span><strong>Team Player</strong><small>SIH 2025 Team of 6</small></div>
+            <div class="soft-item"><span>🏆</span><strong>Achiever</strong><small>School Topper SSC</small></div>
+            <div class="soft-item"><span>📖</span><strong>Quick Learner</strong><small>GPA 8.3 / 10</small></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-tag reveal">
+        <span class="tag-num">03</span><span>Portfolio</span>
+      </div>
+      <h2 class="section-heading reveal">Projects that <em>speak</em><br />louder than words.</h2>
+      <p class="section-sub reveal">Every project was built with real intent — to solve a problem, learn something new, and ship something I'm proud of.</p>
+
+      <!-- Featured project -->
+      <div class="project-featured reveal">
+        <div class="pf-info">
+          <div class="pf-badge">⭐ Featured Project</div>
+          <h3>Smart AI Learning Platform</h3>
+          <p>An AI-powered learning platform supporting both offline and online modes to improve accessibility for rural students. Features multilingual support, a teacher dashboard for monitoring student performance, and smart analytics — built to bridge the digital divide.</p>
+          <div class="pf-tech"><span>Python</span><span>Artificial Intelligence</span><span>Multilingual NLP</span><span>HTML</span><span>MySQL</span><span>Dashboard</span></div>
+          <div class="pf-actions">
+            <a href="https://github.com/pooja-sri123/QuestionGenerator" target="_blank" class="btn-primary">View on GitHub →</a>
+            <a href="#contact" class="btn-ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="pf-mockup-wrap">
+          <div class="browser-mockup">
+            <div class="bm-bar">
+              <span class="bm-dot r"></span>
+              <span class="bm-dot y"></span>
+              <span class="bm-dot g"></span>
+              <div class="bm-url">smart-ai-learning.app</div>
+            </div>
+            <div class="bm-body">
+              <div class="bm-nav-sim"></div>
+              <div class="bm-hero-sim"></div>
+              <div class="bm-cards-sim">
+                <div></div><div></div><div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid projects -->
+      <div class="proj-grid">
+
+        <article class="proj-card reveal">
+          <div class="pc-top">
+            <div class="pc-emoji blue-bg">⚖️</div>
+            <div class="pc-ext">
+              <a href="https://github.com/pooja-sri123/deployment-risk-dashboard" target="_blank" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" target="_blank" title="Live">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" stroke-linecap="round"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>CheckMate — E-Commerce Compliance</h3>
+          <p>AI-driven system to ensure compliance with e-commerce regulations. Features product verification, automated policy checks, and real-time alert mechanisms for compliance issues. Built for SIH 2025.</p>
+          <div class="pc-tech"><span>Python</span><span>AI/ML</span><span>Automation</span><span>MySQL</span></div>
+          <div class="pc-impact">✓ Selected for Smart India Hackathon 2025</div>
+        </article>
+
+        <article class="proj-card reveal">
+          <div class="pc-top">
+            <div class="pc-emoji purple-bg">🎓</div>
+            <div class="pc-ext">
+              <a href="https://github.com/pooja-sri123/deployment-risk-dashboard" target="_blank" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" target="_blank" title="Live">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" stroke-linecap="round"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Future Focus — Career Guidance Platform</h3>
+          <p>A centralized web platform helping students explore educational and career resources. Features smart search, category-based navigation, and a responsive, user-friendly interface.</p>
+          <div class="pc-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span></div>
+          <div class="pc-impact">✓ Responsive design · Smart navigation</div>
+        </article>
+
+        <article class="proj-card reveal">
+          <div class="pc-top">
+            <div class="pc-emoji green-bg">🌐</div>
+            <div class="pc-ext">
+              <a href="https://github.com/pooja-sri123/deployment-risk-dashboard" target="_blank" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" target="_blank" title="Live">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" stroke-linecap="round"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>This Portfolio — FUTURE_FS_01</h3>
+          <p>A professional personal portfolio built for Future Interns Task 1. Responsive, animated, SEO-friendly, with a premium dark editorial design that showcases real skills and projects.</p>
+          <div class="pc-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <div class="pc-impact">✓ Future Interns · FUTURE_FS_01 · 2026</div>
+        </article>
+
+        <article class="proj-card proj-featured-small reveal">
+          <div class="intern-badge">🏆 Future Interns · Task 1</div>
+          <div class="pc-top">
+            <div class="pc-emoji gold-bg">🌐</div>
+            <div class="pc-ext">
+              <a href="https://github.com/pooja-sri123/FUTURE_FS_01" target="_blank" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>This Portfolio Website</h3>
+          <p>A professional portfolio built from scratch — designed to impress recruiters, showcase skills, and land real opportunities.</p>
+          <div class="pc-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <div class="pc-impact gold-text">✓ FUTURE_FS_01 · 2026</div>
+        </article>
+
+      </div>
+
+      <div class="proj-cta reveal">
+        <a href="https://github.com/pooja-sri123" target="_blank" class="btn-ghost">
+          See All Projects on GitHub →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section exp-section">
+    <div class="container">
+      <div class="section-tag reveal">
+        <span class="tag-num">04</span><span>Journey</span>
+      </div>
+      <h2 class="section-heading reveal">Education &amp;<br /><em>Experience.</em></h2>
+
+      <div class="exp-grid">
+
+        <!-- Work -->
+        <div class="exp-col reveal">
+          <h3 class="exp-col-label">💼 Work Experience</h3>
+          <div class="timeline">
+            <div class="tl-item tl-active">
+              <div class="tl-marker"></div>
+              <div class="tl-body">
+                <div class="tl-date">2026 — Present</div>
+                <h4>Full Stack Web Dev Intern</h4>
+                <div class="tl-company">
+                  <span class="co-chip">Future Interns</span>
+                  <span class="co-loc">Remote</span>
+                </div>
+                <p>Building professional portfolio and web applications as part of a structured Full Stack internship program. Developing with HTML, CSS, JavaScript and exploring modern web technologies.</p>
+                <div class="tl-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-marker"></div>
+              <div class="tl-body">
+                <div class="tl-date">Sep 2025</div>
+                <h4>Smart India Hackathon — Team Lead</h4>
+                <div class="tl-company">
+                  <span class="co-chip neutral">SIH 2025</span>
+                  <span class="co-loc">Internal Round</span>
+                </div>
+                <p>Selected for SIH 2025 internal round as part of a team of 6. Built CheckMate — an AI-driven e-commerce compliance system with product verification and automated policy checks.</p>
+                <div class="tl-tech"><span>Python</span><span>AI/ML</span><span>Team of 6</span></div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-marker"></div>
+              <div class="tl-body">
+                <div class="tl-date">Sep 2025</div>
+                <h4>Open Source &amp; GitHub Workshop</h4>
+                <div class="tl-company">
+                  <span class="co-chip neutral">ACM IARE</span>
+                  <span class="co-loc">Hyderabad</span>
+                </div>
+                <p>Participated in the GitHub and Open Source Workshop by ACM IARE chapter. Learned collaborative development workflows, pull requests, and open source contribution best practices.</p>
+                <div class="tl-tech"><span>Git</span><span>GitHub</span><span>Open Source</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education + Certs -->
+        <div class="exp-col">
+          <div class="reveal">
+            <h3 class="exp-col-label">🎓 Education</h3>
+            <div class="timeline">
+              <div class="tl-item tl-active">
+                <div class="tl-marker"></div>
+                <div class="tl-body">
+                  <div class="tl-date">2024 — 2028</div>
+                  <h4>B.Tech — CSE (AI &amp; ML)</h4>
+                  <div class="tl-company">
+                    <span class="co-chip edu">IARE, Hyderabad</span>
+                    <span class="co-loc">Hyderabad</span>
+                  </div>
+                  <p>Specialising in Artificial Intelligence &amp; Machine Learning. GPA: 8.3/10. Building AI-powered real-world projects and participating in national hackathons.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-marker"></div>
+                <div class="tl-body">
+                  <div class="tl-date">Jun 2025</div>
+                  <h4>Diploma in Engineering</h4>
+                  <div class="tl-company">
+                    <span class="co-chip edu">Jyothishmathi Institute</span>
+                    <span class="co-loc">Karimnagar</span>
+                  </div>
+                  <p>Completed Diploma in Engineering with GPA: 9.5/10. Built a strong technical foundation before transitioning to B.Tech at IARE.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="certs-section reveal">
+            <h3 class="exp-col-label" style="margin-top:2.5rem">🏅 Certifications</h3>
+            <div class="certs-grid">
+              <div class="cert-item">
+                <strong>Samsung Innovation Campus</strong>
+                <small>AI/Tech Program · Feb 2026</small>
+              </div>
+              <div class="cert-item">
+                <strong>GitHub &amp; Open Source</strong>
+                <small>ACM IARE Workshop · Sep 2025</small>
+              </div>
+              <div class="cert-item">
+                <strong>Python Programming</strong>
+                <small>Certification · Jan 2025</small>
+              </div>
+              <div class="cert-item">
+                <strong>School Topper — SSC</strong>
+                <small>Zilla Parishad High School · 2022</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-tag reveal">
+        <span class="tag-num">05</span><span>Contact</span>
+      </div>
+      <h2 class="section-heading reveal">Got an idea?<br /><em>Let's make it real.</em></h2>
+      <p class="section-sub reveal">Whether it's a job, a collab, or just a hello — I'm one message away. I read every message carefully.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-left reveal">
+          <blockquote class="contact-quote">
+            "The best way to predict the future is to build it."
+            <cite>— Alan Kay</cite>
+          </blockquote>
+
+          <div class="contact-links">
+            <a href="mailto:pisaripoojapooja@gmail.com" class="cl-item">
+              <div class="cl-icon">✉</div>
+              <div class="cl-text"><strong>Email</strong><span>pisaripoojapooja@gmail.com</span></div>
+              <span class="cl-arrow">→</span>
+            </a>
+            <a href="https://www.linkedin.com/in/pooja-pisari" target="_blank" class="cl-item">
+              <div class="cl-icon">in</div>
+              <div class="cl-text"><strong>LinkedIn</strong><span>pooja-pisari</span></div>
+              <span class="cl-arrow">→</span>
+            </a>
+            <a href="https://github.com/pooja-sri123" target="_blank" class="cl-item">
+              <div class="cl-icon">gh</div>
+              <div class="cl-text"><strong>GitHub</strong><span>pooja-sri123</span></div>
+              <span class="cl-arrow">→</span>
+            </a>
+          </div>
+
+          <div class="avail-badge">
+            <span class="avail-dot"></span>
+            Typically replies within 24 hours
+          </div>
+        </div>
+
+        <div class="contact-right reveal">
+          <form id="contactForm" class="c-form" novalidate>
+            <div class="cf-row">
+              <div class="cf-field">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="John" required />
+              </div>
+              <div class="cf-field">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Doe" />
+              </div>
+            </div>
+            <div class="cf-field">
+              <label for="cemail">Email *</label>
+              <input type="email" id="cemail" name="cemail" placeholder="john@company.com" required />
+            </div>
+            <div class="cf-field">
+              <label for="purpose">Reason for Contact *</label>
+              <select id="purpose" name="purpose" required>
+                <option value="" disabled selected>Choose a reason…</option>
+                <option value="job">Job Opportunity</option>
+                <option value="intern">Internship Offer</option>
+                <option value="collab">Project Collaboration</option>
+                <option value="freelance">Freelance Work</option>
+                <option value="other">Just Saying Hi 👋</option>
+              </select>
+            </div>
+            <div class="cf-field">
+              <label for="cmessage">Message *</label>
+              <textarea id="cmessage" name="cmessage" rows="5" maxlength="500"
+                placeholder="Tell me about your project, role, or idea..." required></textarea>
+              <div class="cf-count"><span id="charCount">0</span>/500</div>
+            </div>
+            <div class="cf-status" id="formStatus" role="alert"></div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="ft-inner">
+      <div class="ft-left">
+        <a href="#" class="ft-logo">PP</a>
+        <p>Building AI solutions, one commit at a time.</p>
+      </div>
+      <nav class="ft-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="ft-social">
+        <a href="https://github.com/pooja-sri123" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/pooja-pisari" target="_blank">LinkedIn</a>
+        <a href="mailto:pisaripoojapooja@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© <span id="fyear">2026</span> Pooja Pisari. All rights reserved.</span>
+      <span class="ft-tag">Future Interns · FUTURE_FS_01</span>
+      <span>Crafted with ♥ &amp; ☕</span>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
